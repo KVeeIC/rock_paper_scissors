@@ -17,13 +17,10 @@ if (x === 0) {
 
 }
 
+function getHumanChoice() {
+    const rps = prompt("Make your move!", "I choose.....") 
+
+}
+
 console.log(getComputerChoice())
-console.log(getComputerChoice())
-console.log(getComputerChoice())
-console.log(getComputerChoice())
-console.log(getComputerChoice())
-console.log(getComputerChoice())
-console.log(getComputerChoice())
-console.log(getComputerChoice())
-console.log(getComputerChoice())
-console.log(getComputerChoice())
+console.log(getHumanChoice())
