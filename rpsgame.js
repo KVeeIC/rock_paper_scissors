@@ -1,12 +1,12 @@
 function getComputerChoice() {
 
-const x = Math.floor(Math.random() * 3) + 1;
+const x = Math.floor(Math.random() * 3) 
 
-if (x >= 0) {
+if (x === 0) {
 
     return "Your opponent chose rock!"
 
-    } else if (x >= 1) {
+    } else if (x === 1) {
 
     return "Your opponent chose paper!"
 
@@ -17,3 +17,13 @@ if (x >= 0) {
 
 }
 
+console.log(getComputerChoice())
+console.log(getComputerChoice())
+console.log(getComputerChoice())
+console.log(getComputerChoice())
+console.log(getComputerChoice())
+console.log(getComputerChoice())
+console.log(getComputerChoice())
+console.log(getComputerChoice())
+console.log(getComputerChoice())
+console.log(getComputerChoice())
