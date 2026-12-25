@@ -18,9 +18,21 @@ if (x === 0) {
 }
 
 function getHumanChoice() {
-    const rps = prompt("Make your move!", "I choose.....") 
+    const answer = prompt("Make your move!", "I choose.....")
+if (answer && answer.toLowerCase() === "rock")   {
+
+    return "You chose rock!"
+
+    } else if (answer && answer.toLowerCase() === "paper") {
+
+        return "You chose paper!"
+
+    } else if (answer && answer.toLowerCase() === "scissors") {
+
+        return "Youc chose scissors!"
+
+    }
 
 }
 
-console.log(getComputerChoice())
-console.log(getHumanChoice())
+console.log(answer)
