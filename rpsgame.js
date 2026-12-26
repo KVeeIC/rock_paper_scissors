@@ -4,38 +4,39 @@ const x = Math.floor(Math.random() * 3)
 
 if (x === 0) {
 
-    return "Your opponent chose rock!"
+    console.log("Your opponent chose rock!")
 
     } else if (x === 1) {
 
-    return "Your opponent chose paper!"
+    console.log("Your opponent chose paper!")
 
     } else {
 
-    return "Your opponent chose scissors!"
+    console.log("Your opponent chose scissors!")
+    
     }
 
 
-}
+} 
 
 
 function getHumanChoice() {
     const answer = prompt("Make your move!", "I choose.....")
 if (answer && answer.toLowerCase() === "rock")   {
 
-    return "You chose rock!"
+    console.log("You chose rock!")
 
     } else if (answer && answer.toLowerCase() === "paper") {
 
-        return "You chose paper!"
+        console.log("You chose paper!")
 
     } else if (answer && answer.toLowerCase() === "scissors") {
 
-        return "You chose scissors!"
+        console.log("You chose scissors!")
 
     } else {
         
-        return "HEY! NO CHEATING! THE GAME IS CALLED ROCK PAPER SCISSORS! NOT ROCK PAPER AND.........well whatever you just put."
+        console.log("HEY! NO CHEATING! THE GAME IS CALLED ROCK PAPER SCISSORS! NOT ROCK PAPER AND.........well whatever you just put.")
     }
 
 }
@@ -47,6 +48,7 @@ let computerScore = 0
 
 
 function playRound(humanChoice, computerChoice) {
+    
     if (humanChoice && humanChoice.toLowerCase() === "rock" && computerChoice === "paper") {
       
         computerScore++
@@ -60,6 +62,36 @@ function playRound(humanChoice, computerChoice) {
 
         console.log("Paper beats rock. You win this round!")
    } 
+
+   else if (humanChoice && humanChoice.toLowerCase() === "scissors" && computerChoice === "paper") {
+
+        humanScore++
+
+        console.log("Scissors cuts paper. You win this round!")
+          
+   }
+
+   else if (humanChoice && humanChoice.toLowerCase() === "paper" && computerChoice === "scissors") {
+
+        computerScore++
+
+        console.log("Scissors cuts paper. You lose this round!")
+
+   }
+
+   else if (humanChoice && humanChoice.toLowerCase() === "scissors" && computerChoice === "rock") {
+
+        computerScore++
+
+        console.log("Rock beats scissors. You lose this round!")
+   }
+
+   else if (humanChoice && humanChoice.toLowerCase() === "rock" && computerChoice === "scissors") {
+
+        humanScore++
+
+        console.log("Rock beats scissors. You win this round!")
+   }
 
    else if (humanChoice && humanChoice.toLowerCase() === "rock" && computerChoice === "rock") {
 
@@ -87,4 +119,5 @@ function playRound(humanChoice, computerChoice) {
 const humanSelection = getHumanChoice();
 
 const computerSelection = getComputerChoice();
-
+ 
+playRound(humanSelection, computerSelection);
