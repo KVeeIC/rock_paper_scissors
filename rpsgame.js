@@ -4,6 +4,8 @@ function getComputerChoice() {
 
 const x = Math.floor(Math.random() * 3) 
 
+let computerChoice;
+
 if (x === 0) {
 
     console.log("Your opponent chose rock!")
@@ -25,10 +27,9 @@ if (x === 0) {
 
 } 
 
-let humanChoice;
-let computerChoice;
 
 function getHumanChoice() {
+    let humanChoice;
     const answer = prompt("Make your move!", "I choose.....")
 if (answer && answer.toLowerCase() === "rock")   {
 
@@ -53,13 +54,21 @@ if (answer && answer.toLowerCase() === "rock")   {
 }
 
 
-let humanScore = 0
-let computerScore = 0
 
 
 
-function playRound(humanChoice, computerChoice) {
-    
+
+
+
+
+
+function playGame() {
+
+       let humanScore = 0
+       let computerScore = 0
+
+    function playRound(humanChoice, computerChoice) {
+  
     if (humanChoice && humanChoice.toLowerCase() === "rock" && computerChoice === "paper") {
       
         computerScore++
@@ -125,10 +134,26 @@ function playRound(humanChoice, computerChoice) {
     console.log("It was a tie!")
 
    }
+    while (humanScore < 5 && computerScore < 5) {
+
+
+        const humanSelection = getHumanChoice();
+
+        const computerSelection = getComputerChoice();
+        
+        playRound(humanSelection, computerSelection);
+
+    }
+        if (humanScore === 5) {
+
+            console.log("Good win! I ain't got nothin but love for ya.")
+    
+        } else if (computerScore === 5) {
+
+            console.log("Your opponent whooped yo ass man. You gotta come back harder next time.")
+        }
+     
+
 }
-
-const humanSelection = getHumanChoice();
-
-const computerSelection = getComputerChoice();
- 
-playRound(humanSelection, computerSelection);
+playGame(); 
+}
