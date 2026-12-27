@@ -75,64 +75,52 @@ function playGame() {
         
         console.log("Paper beats rock. You lose this round!")  
 
-    }
-   else if (humanChoice && humanChoice.toLowerCase() === "paper" && computerChoice === "rock") {
+    }else if (humanChoice && humanChoice.toLowerCase() === "paper" && computerChoice === "rock") {
 
         humanScore++
 
         console.log("Paper beats rock. You win this round!")
-   } 
-
-   else if (humanChoice && humanChoice.toLowerCase() === "scissors" && computerChoice === "paper") {
+    }else if (humanChoice && humanChoice.toLowerCase() === "scissors" && computerChoice === "paper") {
 
         humanScore++
 
         console.log("Scissors cuts paper. You win this round!")
           
-   }
-
-   else if (humanChoice && humanChoice.toLowerCase() === "paper" && computerChoice === "scissors") {
+    } else if (humanChoice && humanChoice.toLowerCase() === "paper" && computerChoice === "scissors") {
 
         computerScore++
 
         console.log("Scissors cuts paper. You lose this round!")
 
-   }
-
-   else if (humanChoice && humanChoice.toLowerCase() === "scissors" && computerChoice === "rock") {
+    } else if (humanChoice && humanChoice.toLowerCase() === "scissors" && computerChoice === "rock") {
 
         computerScore++
 
         console.log("Rock beats scissors. You lose this round!")
-   }
-
-   else if (humanChoice && humanChoice.toLowerCase() === "rock" && computerChoice === "scissors") {
+   } else if (humanChoice && humanChoice.toLowerCase() === "rock" && computerChoice === "scissors") {
 
         humanScore++
 
         console.log("Rock beats scissors. You win this round!")
-   }
-
-   else if (humanChoice && humanChoice.toLowerCase() === "rock" && computerChoice === "rock") {
+   } else if (humanChoice && humanChoice.toLowerCase() === "rock" && computerChoice === "rock") {
 
    
     
     console.log("It was a tie!")
 
-   }  
-   else if (humanChoice && humanChoice.toLowerCase() === "paper" && computerChoice === "paper") {
-
-   
-    
-    console.log("It was a tie!")
-   }
-
-   else if (humanChoice && humanChoice.toLowerCase() === "scissors" && computerChoice === "scissors") {
+   } else if (humanChoice && humanChoice.toLowerCase() === "paper" && computerChoice === "paper") {
 
    
     
     console.log("It was a tie!")
 
+   } else if (humanChoice && humanChoice.toLowerCase() === "scissors" && computerChoice === "scissors") {
+
+   
+    
+    console.log("It was a tie!")
+
+}   
    }
     while (humanScore < 5 && computerScore < 5) {
 
@@ -154,6 +142,6 @@ function playGame() {
         }
      
 
+
 }
-playGame(); 
-}
+playGame();
