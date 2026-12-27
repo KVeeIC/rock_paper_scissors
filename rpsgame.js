@@ -1,44 +1,55 @@
 function getComputerChoice() {
 
+    
+
 const x = Math.floor(Math.random() * 3) 
 
 if (x === 0) {
 
     console.log("Your opponent chose rock!")
+    computerChoice = "rock";
 
     } else if (x === 1) {
 
     console.log("Your opponent chose paper!")
+    computerChoice = "paper";
 
     } else {
 
     console.log("Your opponent chose scissors!")
+    computerChoice = "scissors"
     
     }
 
+   return computerChoice;
 
 } 
 
+let humanChoice;
+let computerChoice;
 
 function getHumanChoice() {
     const answer = prompt("Make your move!", "I choose.....")
 if (answer && answer.toLowerCase() === "rock")   {
 
     console.log("You chose rock!")
+    humanChoice = "rock";
 
     } else if (answer && answer.toLowerCase() === "paper") {
 
         console.log("You chose paper!")
+        humanChoice = "paper"
 
     } else if (answer && answer.toLowerCase() === "scissors") {
 
         console.log("You chose scissors!")
+        humanChoice = "scissors"
 
     } else {
         
         console.log("HEY! NO CHEATING! THE GAME IS CALLED ROCK PAPER SCISSORS! NOT ROCK PAPER AND.........well whatever you just put.")
     }
-
+    return humanChoice;
 }
 
 
