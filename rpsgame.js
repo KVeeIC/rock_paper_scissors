@@ -131,6 +131,8 @@ function playGame() {
         
         playRound(humanSelection, computerSelection);
 
+        alert("Round ended. " + "Here's the score! " + "Your score: " + humanScore + "Opponent score: " + computerScore);
+
     }
         if (humanScore === 5) {
 
@@ -138,7 +140,7 @@ function playGame() {
     
         } else if (computerScore === 5) {
 
-            console.log("Your opponent whooped yo ass man. You gotta come back harder next time.")
+            console.log("Your opponent whooped yo ass man. You gotta come back harder next time. Refresh to run it back.")
         }
      
 
